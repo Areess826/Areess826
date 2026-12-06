@@ -17,13 +17,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - ⛺I'am Still in School and Pursuing High School Education.
-- ⛺I'm a Front-End Developer
-- ⛺I'm a Penestration Testing
-- ⛺I'm a Tech Enthusiast and a Passionate Learner.
-- ⛺I'm currently learning HTML/CSS,JAVASCRIPT,VUE,MYSQL,FLUTTER.TAILWIND,C++,REACT,FIGMA,PYTHON,ANGULAR,KOTLIN.
+- ⛺I'm a Bug Hunter/Pentester
 
 #### Operating System
-[![My Operating System](https://skillicons.dev/icons?i=kali,arch)](https://skillicons.dev)
+[![My Operating System](https://skillicons.dev/icons?i=kali,)](https://skillicons.dev)
 
 
 #### Skills
