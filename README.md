@@ -26,15 +26,6 @@ Here are some ideas to get you started:
 #### Skills
 [![My Skills](https://skillicons.dev/icons?i=html,css,javascript,tailwind,react,flutter,kotlin,mysql,figma,cpp,python,vue,angular,&perline=3)](https://skillicons.dev)
 
-
-#### Socials
-
-![https://www.instagram.com/aress._77/](https://img.shields.io/badge/instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-
-
-
-
-
 <p align="left">
 
 -Anonymous
