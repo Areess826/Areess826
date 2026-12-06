@@ -26,13 +26,6 @@ Here are some ideas to get you started:
 #### Skills
 [![My Skills](https://skillicons.dev/icons?i=html,css,javascript,tailwind,react,flutter,kotlin,mysql,figma,cpp,python,vue,angular,&perline=3)](https://skillicons.dev)
 
-<p align="left">
-
--Anonymous
- “If you’re a good hacker, everyone knows you. But, if you’re a great hacker, no one knows you.”
-  
-</p>
-
 ---
 ###
 
