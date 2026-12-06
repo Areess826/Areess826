@@ -17,14 +17,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - ⛺I'am Still in School and Pursuing High School Education.
-- ⛺I'm a Bug Hunter/Pentester
+- ⛺I'm a Bug Hunter/Penestration Tester
 
 #### Operating System
 [![My Operating System](https://skillicons.dev/icons?i=kali,)](https://skillicons.dev)
 
+#### My Tech Stack
 
-#### Skills
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,tailwind,react,flutter,kotlin,mysql,figma,cpp,python,vue,angular,&perline=3)](https://skillicons.dev)
+#### Front-End
+[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,tailwind,react,vue,typescript&perline=3)](https://skillicons.dev)
+
+
+#### Backend
+[![My Skills](https://skillicons.dev/icons?i=laravel,php,mysql,go&perline=3)](https://skillicons.dev)
 
 ---
 ###
